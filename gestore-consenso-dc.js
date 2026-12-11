@@ -8,7 +8,7 @@
   var COOKIE = 'dc_cookie_consent';
   var VERSION = '20261004';
   var MAX_AGE = 180 * 24 * 60 * 60;
-  var POLICY_URL = 'https://docs.google.com/document/d/1PTTs2QFMqBtZaefLHPrrfMxJRnlGewih/edit';
+  var POLICY_URL = 'https://docs.google.com/document/d/1oON3OMP5GcF97M2soidzUmKC_Mm70BW1/edit';
   var loadedCategories = [];
   var reloadQueued = false;
   var state = readConsent();
