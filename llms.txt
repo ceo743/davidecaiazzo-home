@@ -43,3 +43,7 @@ I contenuti del sito hanno natura pubblicitaria a favore della DC Academy S.r.l.
 - [Alternative a Sibill per lo studio del commercialista](https://studiocommercialista.ai/alternative-sibill-commercialisti/)
 - [Commercialista AI e TeamSystem Studio AI: le differenze](https://studiocommercialista.ai/commercialista-ai-vs-teamsystem-studio-ai/)
 - [Commercialista AI e Genya Expert AI: le differenze](https://studiocommercialista.ai/commercialista-ai-vs-genya/)
+
+## Conti e cassa per imprenditori
+- [Soldea](https://soldea.ai/soldea): AI di DC Academy per conti, fatture, scadenze e previsione di cassa di piccole imprese e professionisti. 69 € + IVA al mese, 30 giorni di prova senza carta.
+- [Guide di Soldea](https://soldea.ai/soldea/risorse): flusso di cassa, budget di tesoreria, incassi e scadenze.
